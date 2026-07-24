@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <rect width="36" height="36" x="2" y="2" rx="8" fill="#387ed1"/>
+  <path d="M12 28 L20 12 L28 28" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="27" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333333">TradeSim</text>
+</svg>
