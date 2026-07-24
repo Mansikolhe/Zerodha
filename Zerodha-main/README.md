@@ -85,6 +85,3 @@ Runs on `http://localhost:3001` (set PORT env variable to avoid conflict with da
 
 This project was built as a learning exercise to understand full-stack development, REST APIs, and MongoDB integration. It is not affiliated with Zerodha Broking Ltd.
 
-## Author
-
-Sayali Pote
